@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Cadastro_LRS/1.0.0": {
+        "runtime": {
+          "Cadastro_LRS.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Cadastro_LRS/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
